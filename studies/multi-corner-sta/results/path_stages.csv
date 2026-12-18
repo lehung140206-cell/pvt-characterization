@@ -1,0 +1,9 @@
+check,order,instance,cell,increment_ns,arc,output_net
+setup,1,data_r_reg[0],DFFQXLHVT,.068,CK->Q,data_r[0]
+setup,2,g1211,INVX1HVT,.017,A->Y,n_37
+setup,3,g1196__1881,NAND3XLHVT,.035,C->Y,n_31
+setup,4,g1190__5122,OAI22XLHVT,.042,A1->Y,n_35
+setup,5,g1185__1617,XNOR2X1HVT,.043,A->Y,n_39
+setup,6,g1180__5526,OAI222XLHVT,.048,B1->Y,n_45
+hold,1,data_r_reg[0],DFFQXLHVT,.063,CK->Q,data_r[0]
+hold,2,g1189__6783,OAI222XLHVT,.043,C1->Y,n_44

@@ -1,0 +1,5 @@
+library,process,nominal_v,actual_v,temperature_c,vt
+fast_vdd1v0_basicCells_hvt,FF,1.0,1.10,0,HVT
+fast_vdd1v0_basicCells_lvt,FF,1.0,1.10,0,LVT
+fast_vdd1v2_basicCells_hvt,FF,1.2,1.32,0,HVT
+slow_vdd1v0_basicCells_hvt,SS,1.0,0.90,125,HVT

@@ -1,0 +1,17 @@
+circuit,library,leakage_nw,internal_nw,switching_nw,total_nw,activity
+not1,fast_vdd1v0_basicCells_hvt,0.02723,3.48017,2.42000,5.92740,genus_default
+not1,fast_vdd1v0_basicCells_lvt,0.39078,3.78210,3.63000,7.80289,genus_default
+not1,fast_vdd1v2_basicCells_hvt,0.06037,5.06779,3.48480,8.61296,genus_default
+not1,slow_vdd1v0_basicCells_hvt,0.00686,2.36784,1.62000,3.99470,genus_default
+nand2,fast_vdd1v0_basicCells_hvt,0.04922,5.70702,4.84000,10.5962,genus_default
+nand2,fast_vdd1v0_basicCells_lvt,0.43107,6.55789,7.26000,14.2490,genus_default
+nand2,fast_vdd1v2_basicCells_hvt,0.11092,8.33378,6.96960,15.4143,genus_default
+nand2,slow_vdd1v0_basicCells_hvt,0.01094,3.95625,3.24000,7.20719,genus_default
+or2,fast_vdd1v0_basicCells_hvt,0.07620,12.4571,4.84000,17.3733,genus_default
+or2,fast_vdd1v0_basicCells_lvt,0.89647,14.2276,7.26000,22.3841,genus_default
+or2,fast_vdd1v2_basicCells_hvt,0.17095,18.1789,6.96960,25.3194,genus_default
+or2,slow_vdd1v0_basicCells_hvt,0.01792,8.21672,3.24000,11.4746,genus_default
+mux2to1,fast_vdd1v0_basicCells_hvt,0.12938,26.7772,9.68000,36.5866,genus_default
+mux2to1,fast_vdd1v0_basicCells_lvt,1.41721,30.2046,14.5200,46.1418,genus_default
+mux2to1,fast_vdd1v2_basicCells_hvt,0.28989,38.7302,15.6816,54.7016,genus_default
+mux2to1,slow_vdd1v0_basicCells_hvt,0.03039,18.2595,5.67000,23.9599,genus_default

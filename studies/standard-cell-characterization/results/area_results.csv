@@ -1,0 +1,17 @@
+circuit,library,cell_count,cell_area_um2,net_area_um2
+not1,fast_vdd1v0_basicCells_hvt,1,0.684,0.000
+not1,fast_vdd1v0_basicCells_lvt,1,0.684,0.000
+not1,fast_vdd1v2_basicCells_hvt,1,0.684,0.000
+not1,slow_vdd1v0_basicCells_hvt,1,0.684,0.000
+nand2,fast_vdd1v0_basicCells_hvt,1,1.026,0.000
+nand2,fast_vdd1v0_basicCells_lvt,1,1.026,0.000
+nand2,fast_vdd1v2_basicCells_hvt,1,1.026,0.000
+nand2,slow_vdd1v0_basicCells_hvt,1,1.026,0.000
+or2,fast_vdd1v0_basicCells_hvt,1,1.368,0.000
+or2,fast_vdd1v0_basicCells_lvt,1,1.368,0.000
+or2,fast_vdd1v2_basicCells_hvt,1,1.368,0.000
+or2,slow_vdd1v0_basicCells_hvt,1,1.368,0.000
+mux2to1,fast_vdd1v0_basicCells_hvt,1,2.394,0.000
+mux2to1,fast_vdd1v0_basicCells_lvt,1,2.394,0.000
+mux2to1,fast_vdd1v2_basicCells_hvt,1,2.394,0.000
+mux2to1,slow_vdd1v0_basicCells_hvt,1,2.394,0.000
